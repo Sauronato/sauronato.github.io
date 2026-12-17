@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- policy-version: 2026-11-30 -->
+<!-- policy-version: 2026-12-13 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -58,13 +58,13 @@
 
 <header>
   <h1>Política de privacidad de GoatLife</h1>
-  <p class="updated">Última actualización: 30 de noviembre de 2026</p>
+  <p class="updated">Última actualización: 13 de diciembre de 2026</p>
   <nav><a href="#es">Español</a><a href="#en">English</a></nav>
 </header>
 
 <section id="es" lang="es">
   <div class="lede">
-    <p><strong>En una frase:</strong> GoatLife funciona sin conexión y guarda tus partidas solo en tu dispositivo. Hay tres funciones conectadas, todas opcionales: si inicias sesión con Google Play Games, tus puntuaciones de clasificación y una copia de seguridad en la nube de tu progreso permanente se guardan en tu cuenta de Google; si realizas una compra integrada (Sellos o GoatCoins), Google Play Billing tramita el pago y GoatLife registra el comprobante para entregarte y restaurar el contenido; y si decides ver un vídeo publicitario a cambio de una GoatCoin, Google (AdMob) trata datos para servirte el anuncio. Además, en Android la app consulta a Google Play si existe una actualización disponible.</p>
+    <p><strong>En una frase:</strong> GoatLife funciona sin conexión y guarda tus partidas en tu dispositivo. Tus partidas en curso y tus ajustes no se envían a ningún servidor, pero pueden incluirse en la copia de seguridad de Android (apartado 2.1). Hay funciones conectadas. Salvo la consulta de actualizaciones y la conexión de compras al abrir la app, todas son opcionales: si inicias sesión con Google Play Games, tus puntuaciones de clasificación y una copia de seguridad en la nube de tu progreso permanente se guardan en tu cuenta de Google; si realizas una compra integrada (Sellos o GoatCoins), Google Play Billing tramita el pago y GoatLife registra el comprobante para entregarte y restaurar el contenido; y si decides ver un vídeo publicitario (a cambio de una GoatCoin o para revivir con el desfibrilador), Google (AdMob) trata datos para servirte el anuncio. Además, en Android la app consulta a Google Play si existe una actualización disponible.</p>
   </div>
 
   <h2>1. Quién es el responsable</h2>
@@ -73,7 +73,8 @@
   <h2>2. Qué datos trata la app</h2>
 
   <h3>2.1 Datos que se quedan en tu dispositivo</h3>
-  <p>GoatLife guarda en una base de datos local (SQLite) el estado de tus partidas y tus preferencias: personaje creado, atributos, inventario, decisiones tomadas, cartas descubiertas, partidas en curso, progreso de cuenta y ajustes (por ejemplo, accesibilidad y audio). <strong>Las partidas en curso y tus ajustes no salen del dispositivo y no los recibimos.</strong> Se borran al desinstalar la app o al limpiar sus datos desde los ajustes de Android.</p>
+  <p>GoatLife guarda en una base de datos local (SQLite) el estado de tus partidas y tus preferencias: personaje creado, atributos, inventario, decisiones tomadas, cartas descubiertas, partidas en curso, progreso de cuenta y ajustes (por ejemplo, accesibilidad y audio). <strong>La app no envía tus partidas en curso ni tus ajustes a ningún servidor, y no los recibimos.</strong> Se borran al desinstalar la app o al limpiar sus datos desde los ajustes de Android.</p>
+  <p><strong>Copia de seguridad de Android.</strong> GoatLife permite que Android copie una sola cosa: la base de datos <code>goatlife.sqlite</code> y su fichero de registro WAL (partidas, ajustes, progreso de cuenta, comprobantes de compra e identificador técnico de instalación). Esa copia va a la copia de seguridad de tu cuenta de Google y a la transferencia de datos al cambiar de móvil. La gestionan Android y Google según los ajustes de copia de seguridad de tu dispositivo y tu cuenta de Google, y el desarrollador no tiene acceso a ella. El consentimiento de anuncios no se copia: tras restaurar se vuelve a pedir. Al restaurar la copia en otro móvil, GoatLife genera un identificador de instalación nuevo. Puedes desactivar la copia en los ajustes de copia de seguridad de Android.</p>
 
   <h3>2.2 Google Play Games: clasificaciones y copia en la nube (opcional)</h3>
   <p>El juego funciona completo sin iniciar sesión. Si pulsas el botón de inicio de sesión y aceptas, GoatLife usa <strong>Google Play Games Services</strong> para dos funciones:</p>
@@ -84,8 +85,8 @@
       <tr><td>Identificador de jugador de Play Games</td><td>Identificarte en las clasificaciones, marcar tu fila y vincular tu copia en la nube</td></tr>
       <tr><td>Nombre visible de tu perfil de Play Games</td><td>Mostrarlo junto a tu marca</td></tr>
       <tr><td>Puntuación de cada categoría al terminar una vida</td><td>Construir la clasificación</td></tr>
-      <tr><td><strong>Nombre del personaje</strong> que tú has escrito (máx. 40 caracteres)</td><td>Mostrarlo junto a tu marca</td></tr>
-      <tr><td>Código numérico del avatar del personaje (5 valores)</td><td>Dibujar el avatar en la clasificación</td></tr>
+      <tr><td><strong>Nombre del personaje</strong> que tú has escrito (se recorta para que la marca no pase de 64 caracteres: unos 35 caracteres sin tildes; con tildes o eñes caben menos)</td><td>Mostrarlo junto a tu marca</td></tr>
+      <tr><td>Código numérico del avatar del personaje (7 valores: forma de la cara, peinado, color de pelo, expresión de los ojos, accesorio, cuerpo y nivel de Fama)</td><td>Dibujar el avatar y mostrar el nivel de Fama en la clasificación</td></tr>
     </tbody>
   </table>
   <p><strong>2. Copia de seguridad en la nube (Saved Games):</strong> GoatLife sincroniza una instantánea (snapshot) en tu propia cuenta de Google Play Games para conservar tu progreso permanente si cambias de dispositivo o reinstalas la app. Ese snapshot incluye:</p>
@@ -102,7 +103,7 @@
   <p>No recibimos ni solicitamos tu dirección de correo: Play Games nos entrega el identificador y el nombre visible de tu perfil, no tu correo. No usamos tu cuenta para nada más que las clasificaciones y la copia de seguridad en la nube.</p>
 
   <h3>2.3 Compras integradas (Google Play Billing, opcional)</h3>
-  <p>GoatLife ofrece compras integradas opcionales (bolsas de <strong>Sellos</strong>, bolsas de <strong>GoatCoins</strong> y la oferta inicial no consumible <strong>Pack Primer Sobre</strong>). El juego completo se puede jugar sin realizar ninguna compra.</p>
+  <p>GoatLife ofrece compras integradas opcionales (bolsas de <strong>Sellos</strong>, bolsas de <strong>GoatCoins</strong> y la oferta inicial no consumible <strong>Pack Primer Sobre</strong>). El juego completo se puede jugar sin realizar ninguna compra. En Android, al abrir la app GoatLife se conecta a Google Play Billing para cargar el catálogo y restaurar compras previas o pendientes, aunque no compres nada.</p>
   <p>Todos los pagos son procesados exclusivamente por <strong>Google Play Billing</strong> (Google LLC). <strong>GoatLife nunca recibe, accede ni almacena datos de tu tarjeta, cuenta bancaria, dirección de facturación ni información financiera personal.</strong></p>
   <p>Cuando compras o restauras productos, Google Play entrega a la app únicamente:</p>
   <table>
@@ -117,8 +118,8 @@
   <p>Al terminar una vida puedes generar una imagen y compartirla. La imagen se crea en tu dispositivo y se entrega a la aplicación que tú elijas (WhatsApp, Instagram, correo, etc.). GoatLife no la envía a ningún servidor propio: el envío lo hará la app que elijas, bajo su propia política de privacidad.</p>
 
   <h3>2.5 Publicidad opcional (Google AdMob)</h3>
-  <p>GoatLife ofrece un único formato publicitario: un <strong>vídeo recompensado</strong> que solo se carga cuando pulsas el botón «Ver vídeo publicitario» de la cartera de GoatCoins, a cambio de una GoatCoin. <strong>Nunca</strong> hay anuncios por sorpresa, y el juego se completa sin ver ninguno. No se pide ni se carga nada de publicidad al arrancar la app.</p>
-  <p>Al pulsar el botón por primera vez, si vives en el Espacio Económico Europeo, el Reino Unido o Suiza, verás el formulario de consentimiento de Google (UMP). Al pedir un anuncio, <strong>Google AdMob</strong>, como proveedor publicitario, puede recibir y tratar:</p>
+  <p>GoatLife ofrece un único formato publicitario: un <strong>vídeo recompensado</strong>. Aparece en tres sitios: el botón «Ver vídeo publicitario (+1 GoatCoin)» de la cartera de GoatCoins, a cambio de una GoatCoin; el botón «Ver vídeo · Revivir al 50 %» del desfibrilador al morir; y el botón «Ver vídeo (+1 GoatCoin) y continuar» del aviso de saldo insuficiente. <strong>Nunca</strong> hay anuncios por sorpresa, y el juego se completa sin ver ninguno. Al arrancar la app no se pide ni se carga ningún anuncio. Cuando tu saldo de GoatCoins es de 3 o menos, y solo después de haber resuelto el consentimiento, la app puede pedir a AdMob un vídeo por adelantado, sin mostrarlo, para tenerlo listo cuando pulses un botón de vídeo. Si la compilación que usas no tiene vídeos activos, no se muestra ningún vídeo y no se pide ningún anuncio.</p>
+  <p>La primera vez que pulsas un botón de vídeo, si vives en el Espacio Económico Europeo, el Reino Unido o Suiza, verás el formulario de consentimiento de Google (UMP). Al pedir un anuncio, <strong>Google AdMob</strong>, como proveedor publicitario, puede recibir y tratar:</p>
   <table>
     <thead><tr><th>Dato</th><th>Para qué</th></tr></thead>
     <tbody>
@@ -133,13 +134,13 @@
   <p>En Android, GoatLife utiliza la API oficial <strong>Google Play In-App Updates</strong> al abrir la app para comprobar a través de Google Play Services si existe una versión más reciente y facilitar su instalación. GoatLife no recoge, guarda ni envía ningún dato personal para esta comprobación; la gestión la realiza directamente Google Play conforme a su política de privacidad.</p>
 
   <h2>3. Qué datos NO tratamos</h2>
-  <p>GoatLife <strong>no</strong> accede ni recopila: contactos, cámara, micrófono, teléfono, mensajes, fotos o archivos ajenos al propio juego, historial de navegación, datos biométricos ni datos de medios de pago (tarjetas o cuentas bancarias); tampoco pide permiso de ubicación. Los únicos identificadores de publicidad y datos de dispositivo que se tratan son los del vídeo opcional del apartado 2.5, y solo cuando lo pides. La app no usa herramientas de analítica ni de informes de fallos propias. Tampoco mantenemos servidores propios: no existe un backend de GoatLife que reciba datos.</p>
+  <p>GoatLife <strong>no</strong> accede ni recopila: contactos, cámara, micrófono, teléfono, mensajes, fotos o archivos ajenos al propio juego, historial de navegación, datos biométricos ni datos de medios de pago (tarjetas o cuentas bancarias); tampoco pide permiso de ubicación. Los únicos identificadores de publicidad y datos de dispositivo que se tratan son los del vídeo opcional del apartado 2.5. La app no usa herramientas de analítica ni de informes de fallos propias. Tampoco mantenemos servidores propios: no existe un backend de GoatLife que reciba datos.</p>
 
   <h2>4. Base legal y finalidad</h2>
   <ul>
     <li><strong>Datos locales:</strong> se tratan para que el juego funcione (ejecución del contrato con el usuario, art. 6.1.b del RGPD).</li>
     <li><strong>Compras integradas y restauración:</strong> los identificadores de producto y tokens de compra se tratan para ejecutar el contrato de compra, entregar el contenido adquirido, restaurar derechos y prevenir fraude o abonos duplicados (art. 6.1.b y art. 6.1.f del RGPD).</li>
-    <li><strong>Datos de Play Games (clasificaciones y copia en la nube):</strong> se tratan con tu consentimiento (art. 6.1.a del RGPD), otorgado al iniciar sesión, y solo para mostrarte en las clasificaciones y sincronizar tu copia de seguridad de cuenta. Puedes retirar el consentimiento cerrando la sesión de Play Games en la app y borrando tus datos de Play Games desde tu cuenta de Google.</li>
+    <li><strong>Datos de Play Games (clasificaciones y copia en la nube):</strong> se tratan con tu consentimiento (art. 6.1.a del RGPD), otorgado al iniciar sesión, y solo para mostrarte en las clasificaciones y sincronizar tu copia de seguridad de cuenta. Puedes retirar el consentimiento borrando tus datos de Play Games desde la app Google Play Games (Play Games → Ajustes → Eliminar datos y cuenta de Play Games) o desde tu cuenta de Google en <a href="https://myaccount.google.com">myaccount.google.com</a>.</li>
     <li><strong>Publicidad:</strong> se trata con tu consentimiento (art. 6.1.a del RGPD y art. 22.2 de la LSSI), que se pide con el formulario de Google antes del primer anuncio y es necesario tanto para la publicidad personalizada como para el almacenamiento de información en tu dispositivo que usa la no personalizada. Puedes jugar sin aceptarlo. Para retirarlo o cambiarlo, abre Ajustes → Anuncios personalizados en la app (visible donde el formulario es obligatorio), o borra el identificador de publicidad desde los ajustes de Android.</li>
   </ul>
 
@@ -147,17 +148,18 @@
   <p>Los destinatarios son <strong>Google LLC</strong> y sus filiales, únicamente en las funciones que utilices:</p>
   <ul>
     <li><strong>Google Play Games Services</strong>, solo si inicias sesión (clasificaciones y copia de seguridad Saved Games en tu cuenta de Google).</li>
-    <li><strong>Google Play Billing</strong>, solo si consultas o realizas una compra integrada o restauras compras.</li>
+    <li><strong>Google Play Billing</strong>, en Android al abrir la app (catálogo y restauración de compras previas o pendientes) y al comprar o restaurar una compra integrada.</li>
     <li><strong>Google Play Services (In-App Updates)</strong>, en Android para comprobar y descargar actualizaciones desde Google Play.</li>
-    <li><strong>Google AdMob</strong>, como proveedor publicitario, solo cuando pides un vídeo. Puede tratar los datos del apartado 2.5 como responsable independiente y compartirlos con sus socios publicitarios según su política: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
+    <li><strong>Copia de seguridad de Android</strong>, si la tienes activada: Google la almacena según tus ajustes de copia de seguridad (apartado 2.1). GoatLife no tiene acceso a ella.</li>
+    <li><strong>Google AdMob</strong>, como proveedor publicitario, solo cuando pides un vídeo o cuando se precarga uno (apartado 2.5). Puede tratar los datos del apartado 2.5 como responsable independiente y compartirlos con sus socios publicitarios según su política: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
   </ul>
   <p>Todos actúan conforme a la política de privacidad de Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Parte de ese tratamiento puede implicar transferencias internacionales amparadas por las garantías de Google. GoatLife no vende datos ni los cede a ningún otro tercero.</p>
 
   <h2>6. Conservación y eliminación</h2>
   <ul>
-    <li><strong>Datos locales:</strong> permanecen en tu dispositivo hasta que borras los datos de la app o la desinstalas.</li>
+    <li><strong>Datos locales:</strong> permanecen en tu dispositivo hasta que borras los datos de la app o la desinstalas. La copia de seguridad de Android se conserva según los ajustes de copia de tu dispositivo y tu cuenta de Google; GoatLife no puede borrarla.</li>
     <li><strong>Datos de Play Games (clasificaciones y copia en la nube Saved Games):</strong> los conserva Google en tu cuenta mientras exista. Puedes borrar los datos de GoatLife o tu perfil completo desde Play Games → Ajustes → Eliminar datos y cuenta de Play Games, o gestionar y solicitar su eliminación en <a href="https://myaccount.google.com">myaccount.google.com</a>.</li>
-    <li><strong>Compras integradas:</strong> el historial de pedidos y facturas lo conserva Google Play en tu cuenta conforme a sus obligaciones legales y fiscales. Puedes consultar tus compras o solicitar reembolsos desde Google Play → Pagos y suscripciones → Historial y presupuesto (<a href="https://play.google.com/store/account/orderhistory">play.google.com/store/account/orderhistory</a>). Los tokens técnicos locales se eliminan al borrar los datos de la app o desinstalarla, y los respaldados en la nube al borrar tus datos de Play Games.</li>
+    <li><strong>Compras integradas:</strong> el historial de pedidos y facturas lo conserva Google Play en tu cuenta conforme a sus obligaciones legales y fiscales. Puedes consultar tus compras o solicitar reembolsos desde Google Play → Pagos y suscripciones → Historial y presupuesto (<a href="https://play.google.com/store/account/orderhistory">play.google.com/store/account/orderhistory</a>). Los tokens técnicos locales se eliminan al borrar los datos de la app o desinstalarla, y los respaldados en la nube al borrar tus datos de Play Games. Los incluidos en la copia de seguridad de Android siguen la suerte de esa copia.</li>
     <li><strong>Datos publicitarios:</strong> los conserva Google según sus propios plazos; GoatLife no guarda ninguno. Puedes gestionarlos desde <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
   </ul>
 
@@ -168,7 +170,7 @@
   <p>GoatLife está dirigido a mayores de 16 años (contenido PEGI 16) y no solicita datos personales a nadie. Los anuncios se configuran con el contenido máximo «T» (adolescentes) y sin tratamiento infantil. Si eres menor de esa edad, no uses la app.</p>
 
   <h2>9. Seguridad</h2>
-  <p>Las comunicaciones con Google Play Games, Google Play Billing, Google Play Services y Google AdMob viajan cifradas mediante TLS. Los datos locales se guardan en el almacenamiento privado de la app.</p>
+  <p>Las comunicaciones con Google Play Games, Google Play Billing, Google Play Services y Google AdMob viajan cifradas mediante TLS. Los datos locales se guardan en el almacenamiento privado de la app. La copia de seguridad de Android la gestionan Android y Google; GoatLife no interviene en ella.</p>
 
   <h2>10. Cambios</h2>
   <p>Si esta política cambia, actualizaremos la fecha del encabezado y, si el cambio es relevante, lo avisaremos en la app (con un aviso no bloqueante la primera vez que la abras tras actualizar) o en la ficha de Play Store.</p>
@@ -179,11 +181,11 @@
 <section id="en" lang="en">
   <header>
     <h1>GoatLife Privacy Policy</h1>
-    <p class="updated">Last updated: November 30, 2026</p>
+    <p class="updated">Last updated: December 13, 2026</p>
   </header>
 
   <div class="lede">
-    <p><strong>In one sentence:</strong> GoatLife works offline and stores your games only on your device. There are three connected features, all optional: if you sign in with Google Play Games, your leaderboard scores and a cloud backup of your permanent account progress are stored in your Google account; if you make an in-app purchase (Seals or GoatCoins), Google Play Billing processes the payment and GoatLife records the purchase token to deliver and restore your items; and if you choose to watch a rewarded video ad in exchange for a GoatCoin, Google (AdMob) processes data to serve you the ad. On Android, the app also checks with Google Play whether an app update is available.</p>
+    <p><strong>In one sentence:</strong> GoatLife works offline and stores your games on your device. The app does not send your in-progress games or your settings to any server, but they may be included in the Android backup (section 2.1). There are connected features. Except for the update check and the purchase connection when the app opens, all are optional: if you sign in with Google Play Games, your leaderboard scores and a cloud backup of your permanent account progress are stored in your Google account; if you make an in-app purchase (Seals or GoatCoins), Google Play Billing processes the payment and GoatLife records the purchase token to deliver and restore your items; and if you choose to watch a rewarded video ad (in exchange for a GoatCoin or to revive with the defibrillator), Google (AdMob) processes data to serve you the ad. On Android, the app also checks with Google Play whether an app update is available.</p>
   </div>
 
   <h2>1. Who is responsible</h2>
@@ -192,7 +194,8 @@
   <h2>2. What data the app handles</h2>
 
   <h3>2.1 Data that stays on your device</h3>
-  <p>GoatLife stores the state of your games and your preferences in a local SQLite database: the character you created, attributes, inventory, decisions taken, cards discovered, active games, account progress and settings (for example, accessibility and audio). <strong>Active games and your settings never leave the device and we do not receive them.</strong> They are erased when you uninstall the app or clear its data in Android settings.</p>
+  <p>GoatLife stores the state of your games and your preferences in a local SQLite database: the character you created, attributes, inventory, decisions taken, cards discovered, active games, account progress and settings (for example, accessibility and audio). <strong>The app does not send your active games or your settings to any server, and we do not receive them.</strong> They are erased when you uninstall the app or clear its data in Android settings.</p>
+  <p><strong>Android backup.</strong> GoatLife lets Android back up one thing only: the <code>goatlife.sqlite</code> database and its WAL file (games, settings, account progress, purchase records and the technical installation identifier). That copy goes to your Google account backup and to the data transfer when you switch phones. Android and Google manage it according to your device and Google account backup settings, and the developer has no access to it. Your ad consent is not copied: it is asked again after a restore. When the copy is restored on another phone, GoatLife generates a new installation identifier. You can turn the backup off in Android's backup settings.</p>
 
   <h3>2.2 Google Play Games: leaderboards and cloud save (optional)</h3>
   <p>The game is fully playable without signing in. If you tap the sign-in button and accept, GoatLife uses <strong>Google Play Games Services</strong> for two features:</p>
@@ -203,8 +206,8 @@
       <tr><td>Play Games player ID</td><td>Identify you on the leaderboard, flag your row and bind your cloud save</td></tr>
       <tr><td>Play Games profile display name</td><td>Shown next to your score</td></tr>
       <tr><td>Score in each category at the end of a life</td><td>Build the leaderboard</td></tr>
-      <tr><td><strong>Character name</strong> that you typed (up to 40 characters)</td><td>Shown next to your score</td></tr>
-      <tr><td>Numeric avatar code of the character (5 values)</td><td>Draw the character's avatar on the leaderboard</td></tr>
+      <tr><td><strong>Character name</strong> that you typed (cut so the tag stays within 64 characters: about 35 characters without accents; accented letters take up more room)</td><td>Shown next to your score</td></tr>
+      <tr><td>Numeric avatar code of the character (7 values: face shape, hairstyle, hair colour, eye expression, accessory, body and Fama level)</td><td>Draw the character's avatar and show its Fama level on the leaderboard</td></tr>
     </tbody>
   </table>
   <p><strong>2. Cloud backup (Saved Games):</strong> GoatLife synchronises a snapshot in your own Google Play Games account to preserve your permanent account progress if you switch devices or reinstall the app. That snapshot contains:</p>
@@ -221,7 +224,7 @@
   <p>We do not receive or request your email address: Play Games gives us your player ID and profile display name, not your email. We use your account for nothing other than the leaderboards and cloud backup.</p>
 
   <h3>2.3 In-app purchases (Google Play Billing, optional)</h3>
-  <p>GoatLife offers optional in-app purchases (<strong>Seals</strong> pouches, <strong>GoatCoins</strong> packs and the one-time non-consumable <strong>Starter Pack</strong>). The full game can be played without making any purchase.</p>
+  <p>GoatLife offers optional in-app purchases (<strong>Seals</strong> pouches, <strong>GoatCoins</strong> packs and the one-time non-consumable <strong>Starter Pack</strong>). The full game can be played without making any purchase. On Android, when the app opens GoatLife connects to Google Play Billing to load the catalogue and restore previous or pending purchases, even if you buy nothing.</p>
   <p>All payments are processed exclusively by <strong>Google Play Billing</strong> (Google LLC). <strong>GoatLife never receives, accesses or stores your payment card, bank account, billing address or personal financial details.</strong></p>
   <p>When you purchase or restore items, Google Play only provides the app with:</p>
   <table>
@@ -236,8 +239,8 @@
   <p>At the end of a life you may generate an image and share it. The image is created on your device and handed to the app you choose (WhatsApp, Instagram, email, etc.). GoatLife does not send it to any server of ours: delivery is performed by the app you picked, under its own privacy policy.</p>
 
   <h3>2.5 Optional advertising (Google AdMob)</h3>
-  <p>GoatLife offers a single ad format: a <strong>rewarded video</strong> that is only loaded when you tap the «Watch ad» button in the GoatCoins wallet, in exchange for one GoatCoin. There are <strong>never</strong> surprise ads, and the game can be completed without watching any. Nothing ad-related is requested or loaded when the app starts.</p>
-  <p>The first time you tap the button, if you live in the European Economic Area, the United Kingdom or Switzerland, you will see Google's consent form (UMP). When an ad is requested, <strong>Google AdMob</strong>, as the ad provider, may receive and process:</p>
+  <p>GoatLife offers a single ad format: a <strong>rewarded video</strong>. It appears in three places: the «Ver vídeo publicitario (+1 GoatCoin)» button in the GoatCoins wallet, in exchange for one GoatCoin; the «Ver vídeo · Revivir al 50 %» button of the defibrillator when you die; and the «Ver vídeo (+1 GoatCoin) y continuar» button of the insufficient-coins notice. There are <strong>never</strong> surprise ads, and the game can be completed without watching any. No ad is requested or loaded when the app starts. When your GoatCoins balance is 3 or less, and only after consent has been resolved, the app may ask AdMob to preload a video without showing it, so that it is ready when you tap a video button. If the build you use has no active videos, no video is shown and no ad is requested.</p>
+  <p>The first time you tap a video button, if you live in the European Economic Area, the United Kingdom or Switzerland, you will see Google's consent form (UMP). When an ad is requested, <strong>Google AdMob</strong>, as the ad provider, may receive and process:</p>
   <table>
     <thead><tr><th>Data</th><th>Purpose</th></tr></thead>
     <tbody>
@@ -252,13 +255,13 @@
   <p>On Android, GoatLife uses the official <strong>Google Play In-App Updates</strong> API when the app opens to check with Google Play Services whether a newer version is available and facilitate updating. GoatLife does not collect, store or transmit any personal data for this check; it is handled directly by Google Play under its privacy policy.</p>
 
   <h2>3. What we do NOT collect</h2>
-  <p>GoatLife does <strong>not</strong> access or collect: contacts, camera, microphone, phone number, messages, photos or files unrelated to the game, browsing history, biometric data or payment method details (cards or bank accounts); it requests no location permission. The only advertising identifiers and device data processed are those of the optional video in section 2.5, and only when you ask for it. The app uses no analytics or crash-reporting tools of its own. We run no servers of our own: there is no GoatLife backend that receives data.</p>
+  <p>GoatLife does <strong>not</strong> access or collect: contacts, camera, microphone, phone number, messages, photos or files unrelated to the game, browsing history, biometric data or payment method details (cards or bank accounts); it requests no location permission. The only advertising identifiers and device data processed are those of the optional video in section 2.5. The app uses no analytics or crash-reporting tools of its own. We run no servers of our own: there is no GoatLife backend that receives data.</p>
 
   <h2>4. Legal basis and purpose</h2>
   <ul>
     <li><strong>Local data:</strong> processed to make the game work (performance of the user contract, Art. 6(1)(b) GDPR).</li>
     <li><strong>In-app purchases and restoration:</strong> product IDs and purchase tokens are processed to perform the purchase contract, deliver the purchased items, restore entitlements and prevent fraud or duplicate credits (Art. 6(1)(b) and Art. 6(1)(f) GDPR).</li>
-    <li><strong>Play Games data (leaderboards and cloud save):</strong> processed on your consent (Art. 6(1)(a) GDPR), given when you sign in, and only to show you on the leaderboards and synchronise your account backup. You can withdraw consent by signing out of Play Games in the app and deleting your Play Games data from your Google account.</li>
+    <li><strong>Play Games data (leaderboards and cloud save):</strong> processed on your consent (Art. 6(1)(a) GDPR), given when you sign in, and only to show you on the leaderboards and synchronise your account backup. You can withdraw consent by deleting your Play Games data in the Google Play Games app (Play Games → Settings → Delete Play Games account &amp; data) or from your Google account at <a href="https://myaccount.google.com">myaccount.google.com</a>.</li>
     <li><strong>Advertising:</strong> processed on your consent (Art. 6(1)(a) GDPR and Art. 22(2) of Spain's LSSI), requested through Google's form before the first ad and required both for personalised ads and for the storage of information on your device used by non-personalised ads. You can play without accepting it. To withdraw or change it, open Settings → Personalised ads in the app (shown where the form is mandatory), or delete the advertising ID in Android settings.</li>
   </ul>
 
@@ -266,17 +269,18 @@
   <p>The recipients are <strong>Google LLC</strong> and its affiliates, solely for the features you use:</p>
   <ul>
     <li><strong>Google Play Games Services</strong>, only if you sign in (leaderboards and Saved Games cloud backup in your Google account).</li>
-    <li><strong>Google Play Billing</strong>, only if you browse, make or restore an in-app purchase.</li>
+    <li><strong>Google Play Billing</strong>, when the app opens on Android (catalogue and restoration of previous or pending purchases) and when you buy or restore an in-app purchase.</li>
     <li><strong>Google Play Services (In-App Updates)</strong>, on Android to check for and download app updates from Google Play.</li>
-    <li><strong>Google AdMob</strong>, as ad provider, only when you request a video. It may process the data in section 2.5 as an independent controller and share it with its advertising partners under its policy: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
+    <li><strong>Android backup</strong>, if you have it enabled: Google stores it according to your backup settings (section 2.1). GoatLife has no access to it.</li>
+    <li><strong>Google AdMob</strong>, as ad provider, only when you request a video or when one is preloaded (section 2.5). It may process the data in section 2.5 as an independent controller and share it with its advertising partners under its policy: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
   </ul>
   <p>All act under Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Some of this processing may involve international transfers covered by Google's safeguards. GoatLife does not sell data or transfer it to any other third party.</p>
 
   <h2>6. Retention and deletion</h2>
   <ul>
-    <li><strong>Local data:</strong> stays on your device until you clear the app's data or uninstall it.</li>
+    <li><strong>Local data:</strong> stays on your device until you clear the app's data or uninstall it. The Android backup is kept according to your device and Google account backup settings; GoatLife cannot delete it.</li>
     <li><strong>Play Games data (leaderboards and Saved Games cloud backup):</strong> kept by Google in your account while it exists. You can delete GoatLife's data or your entire profile from Play Games → Settings → Delete Play Games account &amp; data, or manage and request deletion at <a href="https://myaccount.google.com">myaccount.google.com</a>.</li>
-    <li><strong>In-app purchases:</strong> order history and receipts are kept by Google Play in your account under its legal and tax obligations. You can review your purchases or request refunds from Google Play → Payments &amp; subscriptions → Budget &amp; history (<a href="https://play.google.com/store/account/orderhistory">play.google.com/store/account/orderhistory</a>). Local technical purchase tokens are erased when you clear the app's data or uninstall it, and cloud-backed tokens are erased when you delete your Play Games data.</li>
+    <li><strong>In-app purchases:</strong> order history and receipts are kept by Google Play in your account under its legal and tax obligations. You can review your purchases or request refunds from Google Play → Payments &amp; subscriptions → Budget &amp; history (<a href="https://play.google.com/store/account/orderhistory">play.google.com/store/account/orderhistory</a>). Local technical purchase tokens are erased when you clear the app's data or uninstall it, and cloud-backed tokens are erased when you delete your Play Games data. Tokens included in the Android backup last as long as that backup does.</li>
     <li><strong>Advertising data:</strong> kept by Google under its own retention periods; GoatLife stores none. You can manage it at <a href="https://myadcenter.google.com">myadcenter.google.com</a>.</li>
   </ul>
 
@@ -287,14 +291,14 @@
   <p>GoatLife is directed at people aged 16 and over (PEGI 16 content) and asks no one for personal data. Ads are configured with a maximum content rating of «T» (teen) and without child-directed treatment. If you are under that age, do not use the app.</p>
 
   <h2>9. Security</h2>
-  <p>Communications with Google Play Games, Google Play Billing, Google Play Services and Google AdMob travel encrypted over TLS. Local data is stored in the app's private storage.</p>
+  <p>Communications with Google Play Games, Google Play Billing, Google Play Services and Google AdMob travel encrypted over TLS. Local data is stored in the app's private storage. The Android backup is handled by Android and Google; GoatLife has no role in it.</p>
 
   <h2>10. Changes</h2>
   <p>If this policy changes, we will update the date in the header and, for material changes, announce it in the app (with a non-blocking notice the first time you open it after updating) or on the Play Store listing.</p>
 </section>
 
 <footer>
-  <p>GoatLife — David Alcalá (Sauronato). Documento generado a partir del inventario técnico de la app (drift, games_services, in_app_purchase, google_mobile_ads, in_app_update, share_plus, url_launcher). Sin SDK de analítica, sin crash reporting propio ni backend propio.</p>
+  <p>GoatLife — David Alcalá (Sauronato). Documento generado a partir del inventario técnico de la app (drift, games_services, in_app_purchase, google_mobile_ads, in_app_update, share_plus, url_launcher). Sin herramientas de analítica propias, sin crash reporting propio ni backend propio.</p>
 </footer>
 
 </main>
